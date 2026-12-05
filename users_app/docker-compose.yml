@@ -6,7 +6,7 @@ services:
       POSTGRES_DB: usersdb
       POSTGRES_USER: users
       POSTGRES_PASSWORD: users
-    ports: ["5432:5432"]
+    ports: ["5433:5433"]
     volumes:
       - pgdata:/var/lib/postgresql/data
     stop_signal: SIGINT
